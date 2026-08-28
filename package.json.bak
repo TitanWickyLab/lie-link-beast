@@ -1,0 +1,24 @@
+{
+  "name": "lie-link-beast",
+  "version": "1.0.0",
+  "description": "",
+  "main": "postcss.config.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TitanWickyLab/lie-link-beast.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TitanWickyLab/lie-link-beast/issues"
+  },
+  "homepage": "https://github.com/TitanWickyLab/lie-link-beast#readme"
+}
